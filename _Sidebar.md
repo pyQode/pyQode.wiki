@@ -1,6 +1,6 @@
 Source code editor widget for PyQt/PySide
 
-**Table of contents**
+**Documentation**
 
 - [[Home]]
 
@@ -9,6 +9,9 @@ Source code editor widget for PyQt/PySide
   - [[Scope|About#Scope]]
   - [[Design & philosophy|About#Design-&-philosophy]]
   - [[Project organization|About#Project-organization]]
+  - [[Supported languages|Supported-languages]]
+  - [[Features]]
+  - [[Caveats]]
 
 - [[Getting started|Getting-started]]
   - [[Installation|Getting-started#Installation]]
