@@ -36,3 +36,5 @@ Support for a new language should be added by creating your own pyqode namespace
 To get started, read on the [pyqode.core API reference](http://pyqodecore.readthedocs.org/en/latest/) and look at the *Developers area* of the wiki (there are some templates that you might find useful).
 
 When your package is ready, submit [a new issue](https://github.com/pyQode/pyQode/issues/new) describing your package. If we find it interesting, we might want to invite you to be part of the pyQode team and make your repository an officialy pyQode package!
+
+#### [[Next: News >>|News]]
