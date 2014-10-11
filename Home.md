@@ -34,8 +34,8 @@ To keep a clean and pythonic package tree, we decided to use the concept of [nam
 
 Here are the main sub-projects:
 
-* [pyqode.core]() Core framework (also provides a generic code edit usually used as a fallback editor)
-* [pyqode.python]() Adds python support
-* [pyqode.json]() Adds JSON support
-* [pyqode.cobol]() Adds COBOL support
-* [pyqode.qt]() Shim library that supports PyQt4, PyQt5 and PySide.
+* [pyqode.core](https://github.com/pyQode/pyqode.core): core framework (also provides a generic code edit usually used as a fallback editor)
+* [pyqode.python](https://github.com/pyQode/pyqode.python): adds python support
+* [pyqode.json](https://github.com/pyQode/pyqode.json): adds JSON support
+* [pyqode.cobol](https://github.com/pyQode/pyqode.cobol): adds COBOL support
+* [pyqode.qt](https://github.com/pyQode/pyqode.qt): a shim library that provides supports PyQt4, PyQt5 and PySide.
