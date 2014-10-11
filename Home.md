@@ -24,7 +24,7 @@ pyQode gives you a flexible framework that you can build upon to make your ideal
 
 We made the framework very flexible and versatile by introducing the concept of modes and panels. Modes (and panels) are editor extension that you can install on a code editor widget to modify or improve its behaviour or its appearance. Modes (and panels) can be added/removed on the fly, letting you choose the exact set of features you want for a code editor widget.
 
-## Organization
+## Project organization
 
 Supporting many programming languages means using a lots of dependencies (linters, code completion engines,...). Sometimes you just want to use pyqode for one specific language but don't care about support for other languages (and their dependencies).
 
