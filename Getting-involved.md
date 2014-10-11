@@ -1,3 +1,10 @@
+If you want to help, there are many things you can do:
+* report bugs
+* fix things or implement new feature by submitting pull requests
+* improve the wiki or the documentation
+* improve the test suite and coverage
+* add support for a new language by creating your own pyqode namespace package
+
 ## Reporting bugs
 
 You can report bugs, suggest new feature or simply ask a question on our 
@@ -21,6 +28,8 @@ Know how to fix something? We love pull requests! Here's a quick guide:
 
 ## Adding support for another language
 
-Support for a new language should be added to a new pyqode namespace package. To get started, read on the pyqode.core API reference and have a look Developers area of the wiki (there are some templates that you might find useful).
+Support for a new language should be added by creating your own pyqode namespace package. 
 
-When your package is ready, submit a new issue describing your package. If your package is valuable and well done, we might want to invite you to be part of the pyQode team and make your repository an officialy pyQode package.
+To get started, read on the [pyqode.core API reference](http://pyqodecore.readthedocs.org/en/latest/) and look at the *Developers area* of the wiki (there are some templates that you might find useful).
+
+When your package is ready, submit [a new issue](https://github.com/pyQode/pyQode/issues/new) describing your package. If we find it interesting, we might want to invite you to be part of the pyQode team and make your repository an officialy pyQode package!
