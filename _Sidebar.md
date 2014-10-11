@@ -1,6 +1,6 @@
 Source code editor widget for PyQt/PySide
 
-** Table of contents **
+**Table of contents**
 
 - [[Home]]
 
@@ -21,6 +21,11 @@ Source code editor widget for PyQt/PySide
 
 - [[Tips & tricks|Tips-&-tricks]]
 
-** Tutorials and examples **
+**Tutorials and examples**
 
-** For pyQode developers **
+- [[Hello world|Getting-started#Hello-world]]
+
+**For pyQode developers**
+
+- [[Design & philosophy|About#Design-&-philosophy]]
+- [[Project organization|About#Project-organization]]
