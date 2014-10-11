@@ -1,6 +1,6 @@
-### Source code editor widget for PyQt/PySide
+## Source code editor widget for PyQt/PySide
 
-**Content**
+### Content
 
 - [[About]]
   - [[What is pyQode|About#what-is-pyqode]]
@@ -29,25 +29,25 @@
 
 - [[FAQ]]
 
-**Community**
+### Community
 
 - [[Screen-shots]]
 - [[Projects using pyQode|projects-using-pyQode]]
 
-**Tutorials and examples**
+### Tutorials and examples
 
 - [[Hello world|Getting-started#hello-world]]
 - [[Qt bindings selection|Getting-started#qt-bindings-selection]]
 - [[Changing editor style and properties|Getting-started#changing-editor-style-and-properties]]
 
-**API references**
+### API references
 - [pyqode.core](http://pyqodecore.readthedocs.org/en/latest/)
 - [pyqode.python](http://pyqodepython.readthedocs.org/en/latest/)
 - [pyqode.json]()
 - [pyqode.cobol]()
 - [pyqode.qt]()
 
-**Developers area**
+### Developers area
 - [[Design & philosophy|About#design-&-philosophy]]
 - [[Project organization|About#project-organization]]
 - [[Work-flow|Work-flow]]
