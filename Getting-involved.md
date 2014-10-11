@@ -1,9 +1,12 @@
 If you want to help, there are many things you can do:
+
 * report bugs
 * fix things or implement new feature by submitting pull requests
 * improve the wiki or the documentation
 * improve the test suite and coverage
 * add support for a new language by creating your own pyqode namespace package
+
+You will find valuable information on how to contribute to pyQode by reading the below sections.
 
 ## Reporting bugs
 
