@@ -11,6 +11,9 @@ Source code editor widget for PyQt/PySide
   - [[Project organization|About#Project-organization]]
 
 - [[Getting started|Getting-started]]
+  - [[Installation|Getting-started#Installation]]
+  - [[Language support|Getting-started#Language-support]]
+  - [[Hello world|Getting-started#Hello-world]]
 
 - [[Advanced topics]]
 
