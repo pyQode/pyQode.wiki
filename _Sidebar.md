@@ -5,7 +5,7 @@ Source code editor widget for PyQt/PySide
 - [[About]]
   - [[What is pyQode|About#what-is-pyqode]]
   - [[Scope|About#scope]]
-  - [[Design & philosophy|About#design-&-philosophy]]
+  - [[Design & philosophy|About#design--philosophy]]
   - [[Project organization|About#project-organization]]
   - [[Supported languages|About#supported-languages]]
   - [[Features|About#features]]
@@ -24,7 +24,7 @@ Source code editor widget for PyQt/PySide
   - [[Submitting pull requests|Contributing#submitting-pull-requests]]
   - [[Adding support for a new language|Contributing#adding-support-for-a-new-language]]
 
-- [[Tips & tricks|tips-&-tricks]]
+- [[Tips & tricks|tips--tricks]]
 
 **Community**
 
