@@ -38,6 +38,13 @@ Source code editor widget for PyQt/PySide
 - [[Qt bindings selection|Getting-started#qt-bindings-selection]]
 - [[Changing editor style and properties|Getting-started#changing-editor-style-and-properties]]
 
+**API references**
+- [pyqode.core](http://pyqodecore.readthedocs.org/en/latest/)
+- [pyqode.python](http://pyqodepython.readthedocs.org/en/latest/)
+- [pyqode.json]()
+- [pyqode.cobol]()
+- [pyqode.qt]()
+
 **Developers area**
 - [[Design & philosophy|About#design-&-philosophy]]
 - [[Project organization|About#project-organization]]
