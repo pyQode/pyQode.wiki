@@ -1,7 +1,3 @@
-# About pyQode
-
-This page briefly explains the project.
-
 ## What is pyQode
 
 pyQode is a *flexible source code editor widget/framework* for PyQt/PySide applications. **pyQode is a library, not an IDE**. *You can see it as an alternative to [QScintilla](http://www.riverbankcomputing.com/software/qscintilla/intro).*
