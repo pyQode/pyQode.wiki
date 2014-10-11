@@ -122,12 +122,14 @@ you can directly access to configure the editor.
 
 E.g.:
 
+```python
 # change color scheme
 code_editor.modes.get(PygmentsSyntaxHighlighter).pygments_style = 'monokai'
 # change property
 code_editor.show_white_spaces = True
 # change action shortcut
 code_editor.action_duplicate_line.setShortcut('Ctrl+Shift+Down')
+```
 
 There is no mechanism for serializing properties to a file or to load a keymap because
 we believe those features are very specific to an application (some will want to use 
