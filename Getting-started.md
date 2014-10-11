@@ -24,7 +24,7 @@ The following languages are supported:
 
 E.g., to install support for *Python* and *JSON*, you would run:
 
-```
+```bash
 $ pip install pyqode.python pyqode.json
 ```
 
@@ -120,7 +120,7 @@ Style, properties and action shortcuts are defined as simple python
 [properties](https://docs.python.org/2/library/functions.html#property) that 
 you can directly access to configure the editor.
 
-E.g.:
+For example:
 
 ```python
 # change color scheme
