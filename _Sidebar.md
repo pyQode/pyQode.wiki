@@ -6,4 +6,4 @@ Source code editor widget for PyQt/PySide
   - [[What is pyQode|Home#What-is-pyQode]]
   - [[Scope|Home#Scope]]
   - [[Design & philosophy|Home#Design-&-philosophy]]
-  - [[Project organization|Home#Organization]]
+  - [[Project organization|Home#Project-organization]]
