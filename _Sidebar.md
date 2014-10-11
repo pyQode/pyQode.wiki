@@ -1,6 +1,6 @@
 ### Documentation
 
-- [[About]]
+- [[About pyQode|about-pyqode]]
   - [[What is pyQode|About#what-is-pyqode]]
   - [[Scope|About#scope]]
   - [[Design & philosophy|About#design--philosophy]]
