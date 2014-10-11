@@ -30,7 +30,7 @@ $ pip install pyqode.python pyqode.json
 
 ## Hello world
 
-Here is a simple hello world example. If you want more examples, checkout the ``examples`` directory of each packages.
+Here is a simple hello world example.
 
 ```python
 import sys
@@ -65,3 +65,5 @@ if __name__ == "__main__":
     window.show()
     app.exec_()
 ```
+
+More examples are availabe in the *examples* directory of each package.
