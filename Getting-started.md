@@ -2,7 +2,7 @@
 
 This page summarize the steps needed to get started with pyQode
 
-## Installing pyqode core
+## Installation
 
 To develop a pyqode application, you at least need to install [pyqode.core](htpps://github.com/pyQode/pyqode.core).
 
@@ -12,7 +12,7 @@ $ pip install pyqode.core
 
 Note: if you want to install pyQode for python3 on Linux, use ``pip3`` instead of ``pip``.
 
-## Installing language support packages
+## Language support
 
 Install any additional language support package that you need using pip.
 
