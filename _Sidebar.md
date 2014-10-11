@@ -16,6 +16,7 @@ Source code editor widget for PyQt/PySide
   - [[Language support|Getting-started#language-support]]
   - [[Hello world|Getting-started#hello-world]]
   - [[Qt bindings selection|Getting-started#qt-bindings-selection]]
+  - [[Changing editor style and properties|Getting-started#changing-editor-style-and-properties]]
 
 - [[News]]
 
