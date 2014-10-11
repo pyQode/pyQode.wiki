@@ -27,6 +27,8 @@ Source code editor widget for PyQt/PySide
 
 - [[Tips & tricks|tips--tricks]]
 
+- [[FAQ]]
+
 **Community**
 
 - [[Screen-shots]]
