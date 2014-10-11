@@ -1,4 +1,4 @@
-# Source code editor widget for PyQt/PySide
+### Source code editor widget for PyQt/PySide
 
 **Content**
 
