@@ -31,3 +31,5 @@ Here are the main sub-projects:
 * [pyqode.json](https://github.com/pyQode/pyqode.json): adds JSON support
 * [pyqode.cobol](https://github.com/pyQode/pyqode.cobol): adds COBOL support
 * [pyqode.qt](https://github.com/pyQode/pyqode.qt): a shim library that provides supports PyQt4, PyQt5 and PySide.
+
+#### [[Next: Getting started >>|Getting-started]]
