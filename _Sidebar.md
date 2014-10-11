@@ -7,9 +7,9 @@ Source code editor widget for PyQt/PySide
   - [[Scope|About#Scope]]
   - [[Design & philosophy|About#Design-&-philosophy]]
   - [[Project organization|About#Project-organization]]
-  - [[Supported languages|Supported-languages]]
-  - [[Features]]
-  - [[Caveats]]
+  - [[Supported languages|About#Supported-languages]]
+  - [[Features|About#Features]]
+  - [[Caveats|About#Caveats]]
 
 - [[Getting started|Getting-started]]
   - [[Installation|Getting-started#Installation]]
