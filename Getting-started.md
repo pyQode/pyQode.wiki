@@ -132,3 +132,5 @@ code_editor.action_duplicate_line.setShortcut('Ctrl+Shift+Down')
 There is no mechanism for serializing properties to a file or to load a keymap because
 we believe those features are very specific to an application (some will want to use 
 json in an appdata folder other will want to use QSettings, others don't care about that at all or just want to expose a few options and not all,....).
+
+#### [[Next: Getting involved >>|Getting-involved]]
