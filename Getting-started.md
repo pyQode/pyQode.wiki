@@ -30,7 +30,32 @@ $ pip install pyqode.python pyqode.json
 
 ## Hello world
 
-Here is a simple hello world example.
+pyQode is a client/server API. You need to write both a backend script (or use the default one) and frontend (GUI) script. 
+
+This example will walk you through the steps needed to setup a backend script and a custom CodeEditor widget.
+
+### Backend
+
+All you have to do is to configure the server script (sys.path, workers,...) and call pyqode.core.backend.serve_forever()
+
+```python
+from pyqode.core import backend
+
+if __name__ == '__main__':
+    backend.CodeCompletionWorker.providers.append(
+        backend.DocumentWordsProvider())
+    backend.serve_forever()
+```
+
+### Frontend
+
+All you have to do is:
+
+- create a pyqode.core.api.CodeEdit
+- start the backend process
+- configure CodeEdit
+- open a file or set some text
+- run the Qt main loop
 
 ```python
 import sys
@@ -66,4 +91,25 @@ if __name__ == "__main__":
     app.exec_()
 ```
 
-More examples are availabe in the *examples* directory of each package.
+There are more examples available in the *examples* directory of each package.
+
+## Qt bindings selection
+
+The first thing to do when using pyQode is to specify the Qt bindings you want 
+to use in your application (unless you want to write an application that can run on any 
+version and rely on the automatic discovery of the available bindings).
+
+By default, pyQode will try to use PyQt5 and will fallback to PyQt4 or PySide in case of import errors. You can enforce the use of a specific bindings by setting up the QT_API environment variable.
+
+For example, to use PySide:
+
+```
+import os
+os.environ['QT_API'] = 'PySide'
+from pyqode.qt import QtCore, QtGui, QtWidgets
+print('Qt version:%s' % QtCore.__version__)
+print(QtCore.QEvent)
+print(QtGui.QPainter)
+print(QtWidgets.QWidget)
+```
+
