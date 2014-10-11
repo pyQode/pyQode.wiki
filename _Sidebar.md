@@ -18,12 +18,12 @@ Source code editor widget for PyQt/PySide
   - [[Qt bindings selection|Getting-started#qt-bindings-selection]]
   - [[Changing editor style and properties|Getting-started#changing-editor-style-and-properties]]
 
-- [[News]]
-
 - [[Getting involved|Getting-involved]]
   - [[Reporting bugs|Contributing#reporting-bugs]]
   - [[Submitting pull requests|Contributing#submitting-pull-requests]]
   - [[Adding support for a new language|Contributing#adding-support-for-a-new-language]]
+
+- [[News]]
 
 - [[Tips & tricks|tips--tricks]]
 
