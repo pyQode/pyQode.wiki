@@ -14,18 +14,28 @@ Source code editor widget for PyQt/PySide
   - [[Installation|Getting-started#Installation]]
   - [[Language support|Getting-started#Language-support]]
   - [[Hello world|Getting-started#Hello-world]]
+  - [[Qt bindings selection|Getting-started#Qt-bindings-selection]]
 
-- [[Advanced topics]]
+- [[News]]
 
-- [[Contributing]]
+- [[Getting involved|Getting-involved]]
+  - [[Reporting bugs|Contributing#Reporting-bugs]]
+  - [[Submitting pull requests|Submitting-pull-requests]]
+  - [[Adding support for a new language|Adding-support-for-a-new-language]]
 
 - [[Tips & tricks|Tips-&-tricks]]
+
+**Community**
+
+- [[Screen-shots]]
+- [[Projects using pyQode|Projects-using-pyQode]]
 
 **Tutorials and examples**
 
 - [[Hello world|Getting-started#Hello-world]]
 
-**For pyQode developers**
-
+**Developers area**
 - [[Design & philosophy|About#Design-&-philosophy]]
 - [[Project organization|About#Project-organization]]
+- [[Guidelines|Guidelines]]
+- [[Templates|Templates]]
