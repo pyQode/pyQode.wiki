@@ -1,5 +1,3 @@
-# Getting started
-
 This page summarize the steps needed to get started with pyQode
 
 ## Installation
