@@ -19,9 +19,9 @@ Source code editor widget for PyQt/PySide
   - [[Changing editor style and properties|Getting-started#changing-editor-style-and-properties]]
 
 - [[Getting involved|Getting-involved]]
-  - [[Reporting bugs|Contributing#reporting-bugs]]
-  - [[Submitting pull requests|Contributing#submitting-pull-requests]]
-  - [[Adding support for a new language|Contributing#adding-support-for-a-new-language]]
+  - [[Reporting bugs|Getting-involved#reporting-bugs]]
+  - [[Submitting pull requests|Getting-involved#submitting-pull-requests]]
+  - [[Adding support for a new language|Getting-involved#adding-support-for-a-new-language]]
 
 - [[News]]
 
