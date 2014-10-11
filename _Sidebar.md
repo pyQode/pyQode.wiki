@@ -37,5 +37,6 @@ Source code editor widget for PyQt/PySide
 **Developers area**
 - [[Design & philosophy|About#Design-&-philosophy]]
 - [[Project organization|About#Project-organization]]
+- [[Work-flow|Work-flow]]
 - [[Guidelines|Guidelines]]
 - [[Templates|Templates]]
