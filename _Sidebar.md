@@ -35,6 +35,8 @@ Source code editor widget for PyQt/PySide
 **Tutorials and examples**
 
 - [[Hello world|Getting-started#hello-world]]
+- [[Qt bindings selection|Getting-started#qt-bindings-selection]]
+- [[Changing editor style and properties|Getting-started#changing-editor-style-and-properties]]
 
 **Developers area**
 - [[Design & philosophy|About#design-&-philosophy]]
