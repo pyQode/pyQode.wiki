@@ -3,41 +3,41 @@ Source code editor widget for PyQt/PySide
 **Content**
 
 - [[About]]
-  - [[What is pyQode|About#What-is-pyQode]]
-  - [[Scope|About#Scope]]
-  - [[Design & philosophy|About#Design-&-philosophy]]
-  - [[Project organization|About#Project-organization]]
-  - [[Supported languages|About#Supported-languages]]
-  - [[Features|About#Features]]
-  - [[Caveats|About#Caveats]]
+  - [[What is pyQode|About#what-is-pyqode]]
+  - [[Scope|About#scope]]
+  - [[Design & philosophy|About#design-&-philosophy]]
+  - [[Project organization|About#project-organization]]
+  - [[Supported languages|About#supported-languages]]
+  - [[Features|About#features]]
+  - [[Caveats|About#caveats]]
 
 - [[Getting started|Getting-started]]
-  - [[Installation|Getting-started#Installation]]
-  - [[Language support|Getting-started#Language-support]]
-  - [[Hello world|Getting-started#Hello-world]]
-  - [[Qt bindings selection|Getting-started#Qt-bindings-selection]]
+  - [[Installation|Getting-started#installation]]
+  - [[Language support|Getting-started#language-support]]
+  - [[Hello world|Getting-started#hello-world]]
+  - [[Qt bindings selection|Getting-started#qt-bindings-selection]]
 
 - [[News]]
 
 - [[Getting involved|Getting-involved]]
-  - [[Reporting bugs|Contributing#Reporting-bugs]]
-  - [[Submitting pull requests|Submitting-pull-requests]]
-  - [[Adding support for a new language|Adding-support-for-a-new-language]]
+  - [[Reporting bugs|Contributing#reporting-bugs]]
+  - [[Submitting pull requests|Contributing#submitting-pull-requests]]
+  - [[Adding support for a new language|Contributing#adding-support-for-a-new-language]]
 
-- [[Tips & tricks|Tips-&-tricks]]
+- [[Tips & tricks|tips-&-tricks]]
 
 **Community**
 
 - [[Screen-shots]]
-- [[Projects using pyQode|Projects-using-pyQode]]
+- [[Projects using pyQode|projects-using-pyQode]]
 
 **Tutorials and examples**
 
-- [[Hello world|Getting-started#Hello-world]]
+- [[Hello world|Getting-started#hello-world]]
 
 **Developers area**
-- [[Design & philosophy|About#Design-&-philosophy]]
-- [[Project organization|About#Project-organization]]
+- [[Design & philosophy|About#design-&-philosophy]]
+- [[Project organization|About#project-organization]]
 - [[Work-flow|Work-flow]]
 - [[Guidelines|Guidelines]]
 - [[Templates|Templates]]
