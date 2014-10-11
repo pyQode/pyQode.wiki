@@ -1,13 +1,13 @@
 ### Documentation
 
 - [[About pyQode|about-pyqode]]
-  - [[What is pyQode|About#what-is-pyqode]]
-  - [[Scope|About#scope]]
-  - [[Design & philosophy|About#design--philosophy]]
-  - [[Project organization|About#project-organization]]
-  - [[Supported languages|About#supported-languages]]
-  - [[Features|About#features]]
-  - [[Caveats|About#caveats]]
+  - [[What is pyQode|about-pyqode#what-is-pyqode]]
+  - [[Scope|about-pyqode#scope]]
+  - [[Design & philosophy|about-pyqode#design--philosophy]]
+  - [[Project organization|about-pyqode#project-organization]]
+  - [[Supported languages|about-pyqode#supported-languages]]
+  - [[Features|about-pyqode#features]]
+  - [[Caveats|about-pyqode#caveats]]
 
 - [[Getting started|Getting-started]]
   - [[Installation|Getting-started#installation]]
