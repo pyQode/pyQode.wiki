@@ -1,6 +1,4 @@
-### Source code editor widget for PyQt/PySide
-
-### Content
+### Documentation
 
 - [[About]]
   - [[What is pyQode|About#what-is-pyqode]]
