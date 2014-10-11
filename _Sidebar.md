@@ -23,14 +23,13 @@
   - [[Submitting pull requests|Getting-involved#submitting-pull-requests]]
   - [[Adding support for a new language|Getting-involved#adding-support-for-a-new-language]]
 
-- [[News]]
-
 - [[Tips & tricks|tips--tricks]]
 
 - [[FAQ]]
 
 ### Community
 
+- [[News]]
 - [[Screen-shots]]
 - [[Projects using pyQode|projects-using-pyQode]]
 
