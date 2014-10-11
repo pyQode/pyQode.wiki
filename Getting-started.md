@@ -93,7 +93,7 @@ if __name__ == "__main__":
 
 There are more examples available in the *examples* directory of each package.
 
-## Qt bindings selection
+##Qt bindings selection
 
 The first thing to do when using pyQode is to specify the Qt bindings you want 
 to use in your application (unless you want to write an application that can run on any 
@@ -103,7 +103,7 @@ By default, pyQode will try to use PyQt5 and will fallback to PyQt4 or PySide in
 
 For example, to use PySide:
 
-```
+```python
 import os
 os.environ['QT_API'] = 'PySide'
 from pyqode.qt import QtCore, QtGui, QtWidgets
