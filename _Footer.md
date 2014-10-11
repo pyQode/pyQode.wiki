@@ -1,1 +1,1 @@
-This wiki is public, you are encouraged to come and share all kind of personal contributions: new pages, improvements to existing pages, or even simple corrections.
+This wiki is public domain. You are encouraged to come and share all kind of personal contributions: new pages, improvements to existing pages, or even simple corrections.
