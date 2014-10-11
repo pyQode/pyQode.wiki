@@ -32,4 +32,53 @@ Here are the main sub-projects:
 * [pyqode.cobol](https://github.com/pyQode/pyqode.cobol): adds COBOL support
 * [pyqode.qt](https://github.com/pyQode/pyqode.qt): a shim library that provides supports PyQt4, PyQt5 and PySide.
 
+## Supported languages
+
+Here is the list of supported languages (a support language is a language for which we provide a specialised editor):
+
+- Python
+- JSON
+- Cobol
+
+It is worth noting that [pyqode.core](https://github.com/pyQode/pyqode.core) provides a generic code editor
+that can be used as a fallback when there is no specialised editor for the given language.
+
+
+## Features
+
+Here is the list of the core features (the features you will get for any language):
+
+- support multiple frontends: PyQt5, PyQt4 and PySide
+- simple widget based on QPlainTextEdit
+- easily customisable (modes and panels)
+- native look and feel close to Qt creator
+- built-in modes and panels (line number, code completion,
+  syntax highlighting, code folding,...)
+- Qt Designer plugin
+- client/server architecture for smooth, non-blocking UI
+- a generic code editor with pygments syntax highlighting and a code completion
+  engine based on the words found in the document.
+- a collection of powerful helper widgets such as a splittable tab widget, an interactive
+  console for running user programs interactively or a wrapper for executing console applications
+  with a prompt after the program finished...
+
+Additionally- support multiple frontend: PyQt5, PyQt4 and PySide
+- simple widget based on QPlainTextEdit
+- easily customisable (modes and panels)
+- native look and feel close to Qt creator
+- builtin modes and panels (line number, code completion,
+  syntax highlighting, code folding,...)
+- Qt Designer plugin
+- client/server architecture for smooth, non-blocking UI.
+
+In addition to these features, specialised editors (such as pyqode.python) usually adds a more powerful completion engine and syntax highlighters as well as syntax checkers and so on.
+
+## Caveats
+
+pyQode is using the Qt Text API (QTextDocument, QPlainTextEdit). The API is really nice and let us implement almost anything we wanted but it has a few limitation that are worth knowing before starting using pyQode:
+
+- syntax highlighting is done in the GUI thread. This is a blocking operation. This means that highlighting a new document will block the UI, this is especially problematic when opening big file (10000 lines freeze the UI for about 1s). We've already improved the highlighter performance quite a lot by replacing the use of block user data by bitmask combination (about 5 times faster). But we feel like there is not much things to do to improve the situation. One solution might be to get rid of QSyntaxHighlighter and make highlighting an incremental process (by only highlighing a certain amount of lines before returning to the control to the GUI thread and using a timer to progressively highlight the rest of the file).
+
+- support for multiple cursor will never be as complete as in other editor since multiple cursor cannot be shown by the widget (we can fake multiple selection but not the cursor itself).
+
 #### [[Next: Getting started >>|Getting-started]]
