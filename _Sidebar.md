@@ -45,8 +45,8 @@
 - [pyqode.qt]()
 
 ### Developers area
-- [[Design & philosophy|About#design-&-philosophy]]
-- [[Project organization|About#project-organization]]
+- [[Design & philosophy|about-pyqode#design-&-philosophy]]
+- [[Project organization|about-pyqode#project-organization]]
 - [[Work-flow|Work-flow]]
 - [[Guidelines|Guidelines]]
 - [[Templates|Templates]]
