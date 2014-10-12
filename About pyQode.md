@@ -48,6 +48,7 @@ that can be used as a fallback when there is no specialised editor for the given
 
 Here is the list of the core features (the features you will get for any language):
 
+- works with python 2 (>= 2.7) and python 3 (>= 3.2)
 - support multiple frontends: PyQt5, PyQt4 and PySide
 - simple widget based on QPlainTextEdit
 - easily customisable (modes and panels)
@@ -58,6 +59,15 @@ Here is the list of the core features (the features you will get for any languag
 - client/server architecture for smooth, non-blocking UI
 - a generic code editor with pygments syntax highlighting and a code completion
   engine based on the words found in the document.
+- a complete list of generic features that you can use to make a specialised editor:
+  - code completion
+  - code folding
+  - syntax highlighter
+  - line number area
+  - markers area (e.g. for displaying breakpoints)
+  - easy integration of linters throught the CheckerMode
+  - search and replace in file
+  - API for manipulating text and code folding programmatically
 - a collection of powerful helper widgets such as a splittable tab widget, an interactive
   console for running user programs interactively or a wrapper for executing console applications
   with a prompt after the program finished...
