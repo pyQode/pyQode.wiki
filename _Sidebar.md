@@ -53,7 +53,7 @@
 ### Community
 
 - [[News]]
-- [[Screenshots-and-videos]]
+- [[Screenshots and videos|Screenshots-and-videos]]
 - [[Projects using pyQode|projects-using-pyQode]]
 
 ### Developers area
