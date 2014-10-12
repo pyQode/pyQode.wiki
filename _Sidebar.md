@@ -57,8 +57,5 @@
 - [[Projects using pyQode|projects-using-pyQode]]
 
 ### Developers area
-- [[Design & philosophy|about-pyqode#design-&-philosophy]]
-- [[Project organization|about-pyqode#project-organization]]
-- [[Work-flow|Work-flow]]
 - [[Guidelines|Guidelines]]
-- [[Templates|Templates]]
+- [[Work-flow|Work-flow]]
