@@ -25,8 +25,6 @@
 
 - [[Tips & tricks|Tips-&-tricks]]
 
-- [[FAQ]]
-
 ### Community
 
 - [[News]]
