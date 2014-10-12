@@ -37,4 +37,4 @@ To get started, read on the [pyqode.core API reference](http://pyqodecore.readth
 
 When your package is ready, submit [a new issue](https://github.com/pyQode/pyQode/issues/new) describing your package. If we find it interesting, we might want to invite you to be part of the pyQode team and make your repository an officialy pyQode package!
 
-#### [[Next: Tips & tricks >>|tips--tricks]]
+#### [[Next: Tips & tricks >>|Tips-&-tricks]]
