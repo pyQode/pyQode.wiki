@@ -28,7 +28,6 @@
   - [[Reporting bugs|Getting-involved#reporting-bugs]]
   - [[Submitting pull requests|Getting-involved#submitting-pull-requests]]
   - [[Adding support for a new language|Getting-involved#adding-support-for-a-new-language]]
-  - [[Designer plugins|Advanced-topics#designer-plugins]]
 
 - [[Tips & tricks|Tips-&-tricks]]
 
@@ -56,5 +55,8 @@
 - [[Projects using pyQode|projects-using-pyQode]]
 
 ### Developers area
-- [[Guidelines|Dev#guidelines]]
-- [[Work-flow|Dev#work-flow]]
+- [[Guidelines|Developers-area#guidelines]]
+- [[Work-flow|Developers-area#git-workflow]]
+- [[Reporting bugs|Getting-involved#reporting-bugs]]
+- [[Submitting pull requests|Getting-involved#submitting-pull-requests]]
+- [[Adding support for a new language|Getting-involved#adding-support-for-a-new-language]]
