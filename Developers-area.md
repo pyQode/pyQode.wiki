@@ -12,7 +12,7 @@ For developing pyQode, we recommend running ``pip install -e .`` on each namespa
 
 pyQode is mainly written in python and closely follows the [PEP8 guidelines and naming conventions](http://legacy.python.org/dev/peps/pep-0008/).
 
-Existing packages already test pep8 compliance using the [pytest-pep8](pytest-pep8) plugin.
+Existing packages already test pep8 compliance using the [pytest-pep8](https://pypi.python.org/pypi/pytest-pep8) plugin.
 
 If you are a contributor to an existing package, you should always try to check your code by running the PEP8 tests. Each repository contains information on how to run those tests. **Read the README!**
 
@@ -22,4 +22,9 @@ It is OK to follow the Qt conventions when working with Qt Designer *.ui files.
 
 We are using a light distributed git workflow. The master branch of the official repositories always reflects the latest state of the development. New features and bug fixes are made on a separate branch and submitted as pull request for review. Stable releases can be found in the tags or release sections of each repository. Those tags are then published to pypi.
 
+## Testing
+
+Every pyQode package has a test suite. We are always using [pytest](http://pytest.org/latest/) for running the test suite. Packages which supports different version of python (such as pyqode.core and pyqode.python) are using [tox](https://tox.readthedocs.org/en/latest/) to automate the test suite. Please refer to the README of each project to know how to run the test suite.
+
+All tests are running automatically after every push on [Travis-CI](https://travis-ci.org/)
 
