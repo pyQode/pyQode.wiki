@@ -1,6 +1,6 @@
 This page shows various screenshots of the pyqode code editors and external project which are using it.
 
-Feel free to add share screenshots of your own pyQode based applications ;)
+Feel free to add share screenshots or links to videos of your own pyQode based applications ;)
 
 ## pyqode.core screenshots
 
