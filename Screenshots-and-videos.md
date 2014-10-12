@@ -18,4 +18,12 @@ Screenshot of the pynotepad example application
 
 ## OpenCobolIDE screenshots
 
+* Screenshot of the cobol editor view in [OpenCobolIDE]()
+
 ![OpenCobolIDE](https://github.com/OpenCobolIDE/OpenCobolIDE/blob/master/doc/source/_static/CompilerOutput.png)
+
+* Video of the integration of the [SplittableCodeEditTabWidget](https://github.com/pyQode/pyqode.core/blob/master/pyqode/core/widgets/splittable_tab_widget.py#L670) in OpenCobolIDE
+
+[Video on youtube](https://www.youtube.com/watch?v=0oK--lOdYiI)
+
+
