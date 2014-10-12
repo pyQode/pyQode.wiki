@@ -1,4 +1,4 @@
-### Documentation
+### User documentation
 
 - [[About pyQode|about-pyqode]]
   - [[What is pyQode|about-pyqode#what-is-pyqode]]
