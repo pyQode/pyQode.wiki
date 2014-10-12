@@ -23,7 +23,7 @@
   - [[Submitting pull requests|Getting-involved#submitting-pull-requests]]
   - [[Adding support for a new language|Getting-involved#adding-support-for-a-new-language]]
 
-- [[Tips & tricks|tips--tricks]]
+- [[Tips & tricks|Tips-&-tricks]]
 
 - [[FAQ]]
 
