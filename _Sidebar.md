@@ -21,6 +21,8 @@
   - [[Submitting pull requests|Getting-involved#submitting-pull-requests]]
   - [[Adding support for a new language|Getting-involved#adding-support-for-a-new-language]]
 
+- [[Advanced topics|advanced-topics]]
+
 - [[Tips & tricks|tips--tricks]]
 
 - [[FAQ]]
