@@ -56,5 +56,5 @@
 - [[Projects using pyQode|projects-using-pyQode]]
 
 ### Developers area
-- [[Guidelines|Guidelines]]
-- [[Work-flow|Work-flow]]
+- [[Guidelines|Dev#guidelines]]
+- [[Work-flow|Dev#work-flow]]
