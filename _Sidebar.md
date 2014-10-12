@@ -35,9 +35,9 @@
 ### API references
 - [pyqode.core](http://pyqodecore.readthedocs.org/en/latest/)
 - [pyqode.python](http://pyqodepython.readthedocs.org/en/latest/)
-- [pyqode.json]()
-- [pyqode.cobol]()
-- [pyqode.qt]()
+- [pyqode.json](http://pyqodejson.readthedocs.org/en/latest/)
+- [pyqode.cobol](http://pyqodecobol.readthedocs.org/en/latest/)
+- [pyqode.qt](http://pyqodeqt.readthedocs.org/en/latest/)
 
 ### Tutorials and examples
 
