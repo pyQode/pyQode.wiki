@@ -18,7 +18,7 @@ Screenshot of the pynotepad example application
 
 ## OpenCobolIDE screenshots
 
-* Screenshot of the cobol editor view in [OpenCobolIDE]()
+* Screenshot of the cobol editor view in [OpenCobolIDE](https://github.com/OpenCobolIDE/OpenCobolIDE)
 
 ![OpenCobolIDE](https://github.com/OpenCobolIDE/OpenCobolIDE/blob/master/doc/source/_static/CompilerOutput.png)
 
