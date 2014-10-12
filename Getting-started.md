@@ -16,9 +16,9 @@ Install any additional language support package that you need using pip.
 
 The following languages are supported:
 
-- Python [pyqode.python](htpps://github.com/pyQode/pyqode.core)
-- JSON [pyqode.json](htpps://github.com/pyQode/pyqode.json)
-- COBOL [pyqode.cobol](htpps://github.com/pyQode/pyqode.cobol)
+- Python: [pyqode.python](htpps://github.com/pyQode/pyqode.core)
+- JSON: [pyqode.json](htpps://github.com/pyQode/pyqode.json)
+- COBOL: [pyqode.cobol](htpps://github.com/pyQode/pyqode.cobol)
 
 E.g., to install support for *Python* and *JSON*, you would run:
 
