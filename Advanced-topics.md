@@ -1,0 +1,1 @@
+This page covers some more advanced topics such as creating your own mode or panel.
