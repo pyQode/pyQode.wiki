@@ -44,6 +44,11 @@
 - [[Hello world|Getting-started#hello-world]]
 - [[Qt bindings selection|Getting-started#qt-bindings-selection]]
 - [[Changing editor style and properties|Getting-started#changing-editor-style-and-properties]]
+- [[Create your own modes and panels|Advanced-topics#simple-modes-and-panels]]
+- [[Create your own code checker mode|Advanced-topics#code-checker-modes-linters]]
+- [[Create your own code completion provider|Advanced-topics#code-completion-modes]]
+- [[Create your own syntax highlighter|Advanced-topics#syntax-highlighter-mode]]
+- [[Create your own code folding detector|Advanced-topics#code-folding]]
 
 ### Community
 
