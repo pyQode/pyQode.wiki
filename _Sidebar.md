@@ -25,11 +25,12 @@
 
 - [[Tips & tricks|Tips-&-tricks]]
 
-### Community
-
-- [[News]]
-- [[Screen-shots]]
-- [[Projects using pyQode|projects-using-pyQode]]
+### API references
+- [pyqode.core](http://pyqodecore.readthedocs.org/en/latest/)
+- [pyqode.python](http://pyqodepython.readthedocs.org/en/latest/)
+- [pyqode.json]()
+- [pyqode.cobol]()
+- [pyqode.qt]()
 
 ### Tutorials and examples
 
@@ -37,12 +38,11 @@
 - [[Qt bindings selection|Getting-started#qt-bindings-selection]]
 - [[Changing editor style and properties|Getting-started#changing-editor-style-and-properties]]
 
-### API references
-- [pyqode.core](http://pyqodecore.readthedocs.org/en/latest/)
-- [pyqode.python](http://pyqodepython.readthedocs.org/en/latest/)
-- [pyqode.json]()
-- [pyqode.cobol]()
-- [pyqode.qt]()
+### Community
+
+- [[News]]
+- [[Screen-shots]]
+- [[Projects using pyQode|projects-using-pyQode]]
 
 ### Developers area
 - [[Design & philosophy|about-pyqode#design-&-philosophy]]
