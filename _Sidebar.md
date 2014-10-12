@@ -17,11 +17,18 @@
   - [[Changing editor style and properties|Getting-started#changing-editor-style-and-properties]]
 
 - [[Advanced topics|advanced-topics]]
+  - [[General considerations for creating a mode/panel|Advanced-topics#general-considerations-for-creating-a-modepanel]]
+  - [[Simple modes and panels|Advanced-topics#simple-modes-and-panels]]
+  - [[Code checker modes (linters)|Advanced-topics#code-checker-modes-linters]]
+  - [[Code completion modes|Advanced-topics#code-completion-modes]]
+  - [[Syntax highlighter mode|Advanced-topics#syntax-highlighter-mode]]
+  - [[Code folding|Advanced-topics#code-folding]]
 
 - [[Getting involved|Getting-involved]]
   - [[Reporting bugs|Getting-involved#reporting-bugs]]
   - [[Submitting pull requests|Getting-involved#submitting-pull-requests]]
   - [[Adding support for a new language|Getting-involved#adding-support-for-a-new-language]]
+  - [[Designer plugins|Advanced-topics#designer-plugins]]
 
 - [[Tips & tricks|Tips-&-tricks]]
 
