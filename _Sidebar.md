@@ -16,12 +16,12 @@
   - [[Qt bindings selection|Getting-started#qt-bindings-selection]]
   - [[Changing editor style and properties|Getting-started#changing-editor-style-and-properties]]
 
+- [[Advanced topics|advanced-topics]]
+
 - [[Getting involved|Getting-involved]]
   - [[Reporting bugs|Getting-involved#reporting-bugs]]
   - [[Submitting pull requests|Getting-involved#submitting-pull-requests]]
   - [[Adding support for a new language|Getting-involved#adding-support-for-a-new-language]]
-
-- [[Advanced topics|advanced-topics]]
 
 - [[Tips & tricks|tips--tricks]]
 
