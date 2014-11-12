@@ -60,6 +60,7 @@ All you have to do is:
 import sys
 # Here, you might want to set the ``QT_API`` to use.
 # Valid values are: 'pyqt5', 'pyqt4' or 'pyside'
+# See 
 # import os; os.environ['QT_API'] = 'pyside'
 from pyqode.core import api
 from pyqode.core import modes
@@ -92,8 +93,6 @@ if __name__ == "__main__":
     window.show()
     app.exec_()
 ```
-
-Note that this example is using the pyqode.qt shim (it will use PyQt5 by default and fallback to PyQt4 or PySide if none of them could be imported). If you need to use one specific API, just set the ``QT_API`` environment variable to ``pyqt4`` or ``pyside`` **before** importing any pyqode package.
 
 There are more examples available in the *examples* directory of each package.
 
