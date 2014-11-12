@@ -51,6 +51,7 @@
 
 ### Community
 
+- [gitter](https://gitter.im/pyQode/pyQode?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
 - [#pyqode](irc://chat.freenode.net/pyqode)
 - [[Screenshots and videos|Screenshots-and-videos]]
 - [[Projects using pyQode|projects-using-pyQode]]
