@@ -58,6 +58,8 @@ All you have to do is:
 
 ```python
 import sys
+# here, you might want to set the QT_API to use if you don't want to rely on automatic detection
+# import os; os.environ['QT_API'] = 'pyside'  # in ['pyqt5', 'pyqt4', 'pyside']
 from pyqode.core import api
 from pyqode.core import modes
 from pyqode.core import panels
