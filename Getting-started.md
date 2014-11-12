@@ -90,6 +90,8 @@ if __name__ == "__main__":
     app.exec_()
 ```
 
+Note that this example is using the pyqode.qt shim (it will use PyQt5 by default and fallback to PyQt4 or PySide if none of them could be imported). If you need to use one specific API, just set the ``QT_API`` environment variable to ``pyqt4`` or ``pyside`` **before** importing any pyqode package.
+
 There are more examples available in the *examples* directory of each package.
 
 ##Qt bindings selection
