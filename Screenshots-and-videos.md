@@ -6,14 +6,14 @@ Feel free to add share screenshots or links to videos of your own pyQode based a
 
 Screenshots from the pyqode.core repository. Those screenshots show the usage of generic code editor in the notepad example application.
 
-![Notepad](https://github.com/pyQode/pyqode.core/blob/master/doc/source/_static/notepad.png)
-![Notepad monokai](https://github.com/pyQode/pyqode.core/blob/master/doc/source/_static/notepad-monokai.png)
+![Notepad](https://github.com/pyQode/pyQode/blob/master/media/notepad.png)
+![Notepad monokai](https://github.com/pyQode/pyQode/blob/master/media/notepad-monokai.png)
 
 ## pyqode.python screenshots
 
 Screenshot of the pynotepad example application
 
-![pynotepad](https://github.com/pyQode/pyqode.python/blob/master/doc/source/_static/qidle.png)
+![pynotepad](https://github.com/pyQode/pyQode/blob/master/media/qidle.png)
 
 
 ## OpenCobolIDE screenshots
