@@ -32,11 +32,10 @@
 - [[Tips & tricks|Tips-&-tricks]]
 
 ### API references
-- [pyqode.core](http://pyqodecore.readthedocs.org/en/latest/)
-- [pyqode.python](http://pyqodepython.readthedocs.org/en/latest/)
-- [pyqode.json](http://pyqodejson.readthedocs.org/en/latest/)
-- [pyqode.cobol](http://pyqodecobol.readthedocs.org/en/latest/)
-- [pyqode.qt](http://pyqodeqt.readthedocs.org/en/latest/)
+- [pyqode.core](http://pythonhosted.org/pyqode.core/)
+- [pyqode.python](http://pythonhosted.org/pyqode.python/)
+- [pyqode.json](http://pythonhosted.org/pyqode.json/)
+- [pyqode.qt](http://pythonhosted.org/pyqode.qt/)
 
 ### Tutorials and examples
 
