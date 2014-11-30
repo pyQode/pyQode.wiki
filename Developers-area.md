@@ -6,6 +6,10 @@ pyQode is a namespace package. You should always use the same method for install
 
 For developing pyQode, we recommend running ``pip install -e .`` on each namespace package. This will install the package in development mode so that you can just pull the repository to get the latest changes. We also recommend working with a virtual environment isolated from the system site-packages. That way you develop new features in pyqode and keep a clean system to test the release or for developing another application which requires a stable version of pyQode.
 
+## Versioning
+
+We are using [semantic versioning](http://semver.org/) for versioning pyqode packages: MAJOR.MINOR.PATCH. The MAJOR and MINOR version numbers are what we call the master pyQode version. The master version of a package guarantees its compatibility with other packages that have the same master version.
+
 ## Coding guidelines
 
 pyQode is mainly written in python and closely follows the [PEP8 guidelines and naming conventions](http://legacy.python.org/dev/peps/pep-0008/).
