@@ -56,6 +56,7 @@
 - [[Projects using pyQode|projects-using-pyQode]]
 
 ### Developers area
+- [[Packages versioning|Developers-area#versioning]]
 - [[Coding guidelines|Developers-area#coding-guidelines]]
 - [[Git workflow|Developers-area#git-workflow]]
 - [[Testing|Developers-area#git-workflow]]
