@@ -8,7 +8,9 @@ For developing pyQode, we recommend running ``pip install -e .`` on each namespa
 
 ## Versioning
 
-We are using [semantic versioning](http://semver.org/) for versioning pyqode packages: MAJOR.MINOR.PATCH. The MAJOR and MINOR version numbers are what we call the master pyQode version. The master version of a package guarantees its compatibility with other packages that have the same master version.
+We are using [semantic versioning](http://semver.org/) for versioning pyqode packages: ``MAJOR.MINOR.PATCH``. 
+
+The MAJOR and MINOR version numbers are what we call the master pyQode version. The master version of a package guarantees its compatibility with other packages that have the same master version.
 
 ## Coding guidelines
 
