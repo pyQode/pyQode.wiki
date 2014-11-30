@@ -1,14 +1,12 @@
 This page contains some information for getting started developing pyQode (for contributors or new members of the team)
 
-## Guidelines
-
-### General considerations
+## General considerations
 
 pyQode is a namespace package. You should always use the same method for installing those package. E.g. you cannot install a package with your distribution's package manager and install another one using pip. You cannot install a package in develop mode and the others as regular packages.
 
 For developing pyQode, we recommend running ``pip install -e .`` on each namespace package. This will install the package in development mode so that you can just pull the repository to get the latest changes. We also recommend working with a virtual environment isolated from the system site-packages. That way you develop new features in pyqode and keep a clean system to test the release or for developing another application which requires a stable version of pyQode.
 
-### Coding guidelines
+## Coding guidelines
 
 pyQode is mainly written in python and closely follows the [PEP8 guidelines and naming conventions](http://legacy.python.org/dev/peps/pep-0008/).
 
