@@ -56,8 +56,6 @@
 - [[Projects using pyQode|projects-using-pyQode]]
 
 ### Developers area
-- [[Guidelines|Developers-area#guidelines]]
-- [[Work-flow|Developers-area#git-workflow]]
-- [[Reporting bugs|Getting-involved#reporting-bugs]]
-- [[Submitting pull requests|Getting-involved#submitting-pull-requests]]
-- [[Adding support for a new language|Getting-involved#adding-support-for-a-new-language]]
+- [[Coding guidelines|Developers-area#coding-guidelines]]
+- [[Git workflow|Developers-area#git-workflow]]
+- [[Testing|Developers-area#git-workflow]]
