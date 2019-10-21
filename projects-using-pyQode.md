@@ -6,7 +6,7 @@ OpenCobolIDE is a simple and lightweight COBOL IDE based on the GnuCobol compile
 
 It is developed by the main author of pyQode.
 
-### [QIdle](https://github.com/ColinDuquesnoy/QIdle)
+### [QIdle](https://github.com/merbst/QIdle)
 
 QIdle is a sort of clone of [IDLE](https://docs.python.org/2/library/idle.html) written with pyQode.
 
